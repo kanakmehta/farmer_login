@@ -1,0 +1,13 @@
+farmer_login/
+│
+├── faces/                     <-- Folder (probably for captured face images)
+│
+├── templates/                 <-- HTML templates
+│   ├── login.html
+│   └── register.html
+│
+├── states_district.json       <-- JSON file for state/district data
+├── app.py                     <-- Main Flask app
+├── background_video.mp4       <-- Video background
+├── setup_db.py                <-- Script to set up database
+└── users.db                   <-- Database file
